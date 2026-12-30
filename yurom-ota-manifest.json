@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_utc": 1798613456,
+  "generated_utc": 1798609200,
   "devices": {
     "SM-G973F": {
       "codename": "beyond1lte",
@@ -508,7 +508,7 @@
               "bytes": 273171,
               "sha256": "82f27aa6b5060aea8a25ed926030da3723a936dca2fb7af9acdf2ff3aa39c85b",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_INSTALLER.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_INSTALLER.zip"
               ]
             },
             {
@@ -517,7 +517,7 @@
               "bytes": 936493566,
               "sha256": "abf264039730e89f70acf854a9f24f1013ef41fbb4ab19f17bf42cdf5f6004d7",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_1of7.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_1of7.zip"
               ]
             },
             {
@@ -526,7 +526,7 @@
               "bytes": 937513585,
               "sha256": "b752b71147b64e81fed76fbfa7e24e84b53e31041e56266268dbd19b4378b469",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_2of7.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_2of7.zip"
               ]
             },
             {
@@ -535,7 +535,7 @@
               "bytes": 987332204,
               "sha256": "321544abad5ef97bf222a93faba28bb77e9f744c3905aca780dc12fbca051fad",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_3of7.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_3of7.zip"
               ]
             },
             {
@@ -544,7 +544,7 @@
               "bytes": 927882322,
               "sha256": "ac2757e60403498c82c04896a7afdb688f358bb41146b1da9c7cc43558e20499",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_4of7.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_4of7.zip"
               ]
             },
             {
@@ -553,7 +553,7 @@
               "bytes": 912583888,
               "sha256": "13452e62a6097ce667220ffe233253adfa98134b62b342edccbaf30701303af1",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_5of7.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_5of7.zip"
               ]
             },
             {
@@ -562,7 +562,7 @@
               "bytes": 554038755,
               "sha256": "f7b37e373794dcc752c4a3146a606241d136f6d06afac9c79262208b849878be",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_6of7.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_6of7.zip"
               ]
             },
             {
@@ -571,7 +571,7 @@
               "bytes": 576618320,
               "sha256": "1ed08e872cbf4f6f6082de137d307cf1b74d7e7635b75b204f6023fc997c3e74",
               "urls": [
-                "https://github.com/skizilisik/S10_A17_OneUI9_R13/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_7of7.zip"
+                "https://github.com/skizilisik/S10_A17_OneUI9_R12/releases/download/S8/MiCR0_Ultra_SM-G973F_r13_S8_DATA_7of7.zip"
               ]
             }
           ],
