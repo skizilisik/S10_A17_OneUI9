@@ -87,11 +87,9 @@ fix and more), read [`MODS.md`](MODS.md).
 
 | Device | Model | Codename | Status |
 |--------|-------|----------|--------|
-| Galaxy S10e | **SM-G970F** | `beyond0lte` | Upstream builds; our fixes target S10 |
 | Galaxy S10 | **SM-G973F** | `beyond1lte` | **Physically flashed and live-verified** (clean install, FBE v2, SELinux Enforcing) |
-| Galaxy S10+ | **SM-G975F** | `beyond2lte` | Upstream builds; our fixes target S10 |
 
-**Exynos 9820 variants only.** Snapdragon models, Korean N variants and the S10 5G are not supported.
+**Only SM-G973F (beyond1lte) is supported.** All other S10 variants (S10e, S10+) and Exynos 9820 variants other than beyond1lte are not targets of this fork.
 
 ## Downloads
 
